@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로봇소프트웨어과 포트폴리오 - Robot S/W Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">rb</div>
+                <div class="logo-text">
+                    <span class="rainbow">RAINBOW</span>
+                    <span class="robotics">ROBOTICS</span>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">제품</a></li>
+                    <li><a href="#">기술지원</a></li>
+                    <li><a href="#">회사소개</a></li>
+                    <li><a href="#">적용사례</a></li>
+                    <li><a href="#">채용</a></li>
+                    <li><a href="#">PR/IR</a></li>
+                    <li><a href="#board">게시판</a></li>
+                    <li><a href="#">문의</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-menu-btn" style="display: none; cursor: pointer; font-size: 1.5rem;">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            
+            <div class="util-nav">
+                <div class="dropdown">
+                    <span>FAMILY SITE <i class="fas fa-chevron-down text-xs"></i></span>
+                </div>
+                <div class="dropdown lang">
+                    <span>KR <i class="fas fa-chevron-down text-xs"></i></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg" style="background-image: url('./images/hero_robot_1778491923087.png');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content container">
+            <h2 class="hero-subtitle-en slide-up">Building the future</h2>
+            <h3 class="hero-subtitle-ko slide-up delay-1">더 나은 미래를 위해</h3>
+            <h1 class="hero-title slide-up delay-2">사족보행 로봇을 개발합니다</h1>
+            <a href="#" class="view-more slide-up delay-3">VIEW MORE <i class="fas fa-chevron-right"></i></a>
+        </div>
+        
+        <div class="hero-bottom container">
+            <div class="carousel-indicators">
+                <div class="indicator active"></div>
+                <div class="indicator"></div>
+                <div class="indicator"></div>
+                <div class="indicator"></div>
+                <div class="indicator play-pause"><i class="fas fa-pause"></i></div>
+            </div>
+            
+            <div class="scroll-indicator">
+                Scroll <i class="fas fa-arrow-down"></i>
+            </div>
+            
+            <div class="news-ticker">
+                <strong>NEWS <i class="fas fa-chevron-right"></i></strong>
+                <span>와이파워원, 레인보우로보틱스·PHA 자율주행이동로봇 무선 충전 시...</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Collaborative Robot -->
+    <section id="portfolio1" class="split-section fade-in-section">
+        <div class="split-content left-content">
+            <div class="section-headers">
+                <h4>협동로봇</h4>
+                <p class="section-desc">안전하고 편리하게, 로봇과 함께 일한다</p>
+            </div>
+            
+            <div class="product-info">
+                <h2 class="product-title">RB SERIES</h2>
+                <p class="product-desc">로봇 전문가가 아니어도 제조업과 서비스업 현장에서<br>손쉽게 사용할 수 있습니다.</p>
+                <a href="#" class="view-more">VIEW MORE <i class="fas fa-chevron-right"></i></a>
+                
+                <h2 class="product-title dimmed">RB-N SERIES</h2>
+            </div>
+        </div>
+        <div class="split-image right-image">
+            <div class="img-wrapper" style="background-image: url('./images/cobot_arm_1778491938872.png');" role="img" aria-label="산업용 협동로봇의 관절 제어 시뮬레이션"></div>
+        </div>
+    </section>
+
+    <!-- Section: Quadruped Robot -->
+    <section id="portfolio2" class="split-section reverse fade-in-section">
+        <div class="split-content left-content">
+            <div class="section-headers">
+                <h4>사족보행 로봇</h4>
+                <p class="section-desc">미래를 위한 놀라운 도약, 첫 발을 내딛다</p>
+            </div>
+            
+            <div class="product-info">
+                <h2 class="product-title">RBQ SERIES</h2>
+                <p class="product-desc">순수 자체 기술로 개발한 사족보행 로봇으로<br>감시, 정찰, 수색 임무 수행에 최적화되어 있습니다.</p>
+                <a href="#" class="view-more">VIEW MORE <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+        <div class="split-image right-image">
+            <div class="img-wrapper" style="background-image: url('./images/quadruped_isolated_1778491952323.png'); background-size: contain; background-color: #111;" role="img" aria-label="사족보행 로봇의 장애물 인식 및 주행 모습"></div>
+        </div>
+    </section>
+
+    <!-- Section: Bipedal Robot -->
+    <section id="portfolio3" class="split-section left-image-layout fade-in-section">
+        <div class="split-image left-image">
+            <div class="img-wrapper" style="background-image: url('./images/humanoid_robot_1778491969549.png'); background-size: contain; background-color: #111;" role="img" aria-label="이족보행 휴머노이드 로봇의 동역학 제어 모델"></div>
+        </div>
+        <div class="split-content right-content">
+            <div class="section-headers">
+                <h4>이족보행 로봇</h4>
+                <p class="section-desc">대한민국을 대표하는 인간형 로봇, 원천 기술의 토대가 되다</p>
+            </div>
+            
+            <div class="product-info">
+                <h2 class="product-title">HUBO2</h2>
+                <p class="product-desc">대한민국을 대표하는 인간형 이족보행 로봇</p>
+                <a href="#" class="view-more">VIEW MORE <i class="fas fa-chevron-right"></i></a>
+                
+                <h2 class="product-title dimmed">DRC-HUBO</h2>
+                <h2 class="product-title dimmed">FX-2</h2>
+            </div>
+        </div>
+    </section>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news-section container fade-in-section">
+        <div class="news-header">
+            <h1 class="news-title">NEWS</h1>
+            <a href="#" class="view-more-text">더보기 <i class="fas fa-chevron-right"></i></a>
+        </div>
+        
+        <div class="news-grid">
+            <!-- News Card 1 -->
+            <div class="news-card">
+                <div class="news-img" style="background-image: url('./images/news_1_1778491986653.png');" role="img" aria-label="보도자료 사진"></div>
+                <div class="news-content">
+                    <div class="news-meta">
+                        <span class="news-category">보도자료</span>
+                        <span class="news-date">2026-04-02 09:30:30</span>
+                    </div>
+                    <h3 class="news-headline">플라잎-레인보우로보틱스, 제조 특화 AI 양팔로봇 V2 공동 개발 추진</h3>
+                </div>
+            </div>
+
+            <!-- News Card 2 -->
+            <div class="news-card">
+                <div class="news-img" style="background-image: url('./images/news_2_1778492001256.png');" role="img" aria-label="업무협약 사진"></div>
+                <div class="news-content">
+                    <div class="news-meta">
+                        <span class="news-category">보도자료</span>
+                        <span class="news-date">2026-03-03 09:30:30</span>
+                    </div>
+                    <h3 class="news-headline">현인타운개발, 레인보우로보틱스와 인공지능 보안로봇 도입 업무협약 체결</h3>
+                </div>
+            </div>
+
+            <!-- News Card 3 -->
+            <div class="news-card">
+                <div class="news-img" style="background-image: url('./images/news_1_1778491986653.png');" role="img" aria-label="연구실 세미나 진행 사진"></div>
+                <div class="news-content">
+                    <div class="news-meta">
+                        <span class="news-category">보도자료</span>
+                        <span class="news-date">2026-02-23 09:30:30</span>
+                    </div>
+                    <h3 class="news-headline">이재용 회장 '삼성의 미래' PICK "올해 일 낸다" — 휴머노이드 원조 레인보우로보...</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Board Section -->
+    <section id="board" class="board-section container fade-in-section" style="padding-top: 100px; padding-bottom: 100px;">
+        <div class="section-headers" style="margin-bottom: 30px;">
+            <h4>커뮤니티 (레인보우로보틱스 게시판)</h4>
+            <p class="section-desc">자유롭게 의견을 나누고 정보를 공유하세요.</p>
+        </div>
+        
+        <div class="board-container">
+            <div class="board-header">
+                <span class="post-count">총 <span id="post-count">0</span>건의 게시물이 있습니다.</span>
+                <button id="btn-write" class="btn-primary">글쓰기</button>
+            </div>
+            
+            <table class="board-table">
+                <thead>
+                    <tr>
+                        <th width="10%">번호</th>
+                        <th width="50%">제목</th>
+                        <th width="15%">작성자</th>
+                        <th width="15%">작성일</th>
+                        <th width="10%">관리</th>
+                    </tr>
+                </thead>
+                <tbody id="board-list">
+                    <tr><td colspan="5" class="empty-message">게시물을 불러오는 중입니다...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Write Modal -->
+    <div id="write-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>새 글 작성</h3>
+                <span class="close-modal" id="close-write">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>제목</label>
+                    <input type="text" id="post-title" placeholder="제목을 입력하세요">
+                </div>
+                <div class="form-group flex-group">
+                    <div>
+                        <label>작성자</label>
+                        <input type="text" id="post-author" placeholder="이름 또는 닉네임">
+                    </div>
+                    <div>
+                        <label>비밀번호</label>
+                        <input type="password" id="post-password" placeholder="삭제 시 필요한 비밀번호">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>내용</label>
+                    <textarea id="post-content" rows="6" placeholder="내용을 입력하세요"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="btn-submit-post" class="btn-primary">등록하기</button>
+                <button id="btn-cancel-write" class="btn-secondary">취소</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Delete Modal -->
+    <div id="delete-modal" class="modal">
+        <div class="modal-content modal-sm">
+            <div class="modal-header">
+                <h3>게시글 삭제</h3>
+                <span class="close-modal" id="close-delete">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p style="margin-bottom: 15px; color: var(--text-secondary); font-size: 0.9rem;">글 작성 시 입력한 비밀번호를 입력해주세요.</p>
+                <div class="form-group">
+                    <input type="password" id="delete-password" placeholder="비밀번호">
+                    <input type="hidden" id="delete-post-id">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="btn-confirm-delete" class="btn-danger">삭제하기</button>
+                <button id="btn-cancel-delete" class="btn-secondary">취소</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer placeholder to allow scrolling past news -->
+    <footer style="height: 100px; background-color: #111; border-top: 1px solid #333;"></footer>
+
+    <!-- Firebase Compat SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore-compat.js"></script>
+    
+    <script src="script.js"></script>
+    <script src="board.js"></script>
+</body>
+</html>
